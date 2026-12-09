@@ -7,3 +7,14 @@
 !.env.example
 .codex/
 *.private.*
+
+# local AI tool config
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.cursor/
+.gemini/
+.superpowers/
+.cursorrules
+.windsurfrules
+copilot-instructions.md
